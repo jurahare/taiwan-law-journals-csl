@@ -3,6 +3,8 @@
 > On 18 May 2026, the second version of the _Example_ was released, but this CSL project was based on its first version in 2025 and was not updated accordingly.
 > 《凡例》在 2026 年 5 月 18 日發布了第 2 版，但本 CSL 專案基於 2025 年的第 1 版製作，目前暫未配合更新。
 
+## Introduction 專案介紹
+
 This repository provides the Citation Style Language (CSL) file for the _Law Journal Citation Style Example_ (non-official translation, 法學期刊引註格式凡例). This style was jointly established by the four Tier 1 TSSCI law journals in Taiwan.
 
 本專案提供由台灣四本 TSSCI 第一級法律學期刊共同研擬之《法學期刊引註格式凡例》 Citation Style Language (CSL) 檔案，方便研究者於 Zotero 等文獻管理軟體中使用。
@@ -22,3 +24,11 @@ Currently, this project only supports citation formatting for Chinese references
 If you find any formatting errors or have suggestions for improvement, please open an issue or submit a pull request.
 
 如果發現格式錯誤或有改進建議，歡迎提出 Issues 或提交 Pull Request。
+
+## 特殊欄位說明
+
+《法學期刊引註格式凡例》不要求在文末提供參考文獻清單，但部分使用《凡例》的期刊仍要求在投稿時提供，出刊時才會移除。
+
+為方便撰稿人使用本 CSL 樣式，仍提供參考文獻清單輸出設定（是否輸出，是由您在 Microsoft Word 或 LaTex 等文件編輯器中決定），其中中文作者可依據姓氏筆畫數排序。
+
+我們使用中文法學引註較少用到的欄位 `number-of-pages` 來儲存姓氏筆畫資訊，請將姓氏筆畫數以字串形式（為便程式比對，請記得補 0, 例如黃姓為 `"12"`，林姓為 `"08"`）輸入到該則文獻的 `number-of-pages` 欄位。
