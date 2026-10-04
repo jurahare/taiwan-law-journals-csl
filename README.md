@@ -13,7 +13,7 @@ This project is an unofficial implementation, and is not affiliated with the NST
 
 本專案並非由國科會人文處、人社中心、法律學門或上述期刊編輯單位官方提供，並不擔保自動引用格式的完全正確性，使用者仍應謹慎檢查。
 
-The CSL file in this project is adapted from the "_Manual of Legal Citation_ (Multilingual)" CSL style developed by Zeping Lee and licensed under CC BY-SA 3.0. This project is released under the CC BY-SA 4.0 license.
+The CSL file in this project is adapted from the "[_Manual of Legal Citation_ (Multilingual)](https://zotero-chinese.com/styles/法学引注手册（多语言）)" CSL style developed by Zeping Lee and licensed under CC BY-SA 3.0. This project is released under the CC BY-SA 4.0 license.
 
 本專案的 CSL 檔案，是基於 Zeping Lee 開發的「法学引注手册（多语言）」 CSL 檔案（採用 CC BY-SA 3.0 授權）修改而成，採用 CC BY-SA 4.0 授權。
 
