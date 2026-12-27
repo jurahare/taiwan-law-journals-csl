@@ -1,7 +1,13 @@
 # Law Journals Citation Style Guide (法學期刊引註格式凡例) CSL
 
-> On 18 May 2026, the second version of the _Guide_ was released, but this CSL project was based on its first version in 2025 and was not updated accordingly.
-> 《凡例》在 2026 年 5 月 18 日發布了第 2 版，但本 CSL 專案基於 2025 年的第 1 版製作，目前暫未配合更新。
+> [!WARNING]
+> **This style is no longer maintained. Please use [taiwan-law-journals-citation-csl](https://github.com/jurahare/taiwan-law-journals-citation-csl) instead**, which follows the version of the _Guide_ revised on 18 May 2026 and supports Chinese, English, German, Japanese, and French references. This style follows the first version of 2025 and only supports Chinese references.
+>
+> **本樣式已停止維護，請改用 [taiwan-law-journals-citation-csl](https://github.com/jurahare/taiwan-law-journals-citation-csl)。** 新樣式依《凡例》2026 年 5 月 18 日修訂版製作，支援中、英、德、日、法文文獻；本樣式依 2025 年第 1 版製作，僅支援中文文獻。
+>
+> Zotero treats the two as different styles, so this one will **not** update itself to the new one. Install the new style, then select it in the document preferences of your existing documents.
+>
+> Zotero 會將兩者視為不同的樣式，**不會自動更新**。請安裝新樣式，並在既有文件的「文件偏好設定」中改選。安裝與升級方式見[新專案的說明](https://github.com/jurahare/taiwan-law-journals-citation-csl#安裝)。
 
 ## Introduction 專案介紹
 
